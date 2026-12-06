@@ -196,7 +196,7 @@ details p{margin:0 0 14px;color:var(--suave)}
 @media(prefers-reduced-motion:no-preference){.balao:not([hidden]){animation:sobe .35s ease-out}}
 @keyframes sobe{from{transform:translateY(10px);opacity:0}}
 
-@media(max-width:1100px){.topo nav a:not(.btn){display:none}.rod-in{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.topo nav a:not(.btn):not(.ig-topo){display:none}.rod-in{grid-template-columns:1fr 1fr}}
 @media(max-width:820px){
  .heroi-in{grid-template-columns:minmax(0,1fr)}
  .palco{height:330px;max-width:440px;width:100%;justify-self:center}
@@ -240,3 +240,39 @@ details p{margin:0 0 14px;color:var(--suave)}
 @media(max-width:600px){.repres .btn{width:100%}}
 @media(max-width:600px){.btn.grande{white-space:normal;text-align:center;line-height:1.25}}
 @media(max-width:1180px){.topo nav a:not(.btn){font-size:14px}}
+
+/* avaliações do Google */
+.avaliacoes{background:var(--bg)}
+.av-topo{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4vw,48px);align-items:center}
+.nota-g{display:flex;align-items:center;gap:14px;background:var(--graf);color:#fff;border-radius:24px;padding:18px 24px}
+.nota-g>b{font-size:clamp(48px,6vw,72px);font-weight:900;line-height:1;color:#ffc94d;letter-spacing:-.04em}
+.nota-g p{margin:0;font-weight:700;font-size:14px;color:#e8e2dc}
+.estrelas{margin:0;color:#ffb400;font-size:20px;letter-spacing:2px;line-height:1.2}
+.nota-g .estrelas{font-size:22px;color:#ffc94d}
+.av-tit h2{color:var(--red-txt);margin-bottom:4px}
+.av-tit .sub{margin:0}
+.av-lista{list-style:none;padding:4px 2px 14px;margin:26px auto 0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory}
+.av{scroll-snap-align:start;background:var(--cartao);border:1px solid var(--linha);border-radius:22px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.av blockquote{margin:0;flex:1;font-size:15.5px;line-height:1.55}
+.av blockquote::before{content:"“";display:block;font-size:44px;line-height:.6;color:var(--red-txt);font-weight:900;margin-top:8px}
+.av-quem{margin:0;display:grid}
+.av-quem span{font-size:13px;color:var(--suave)}
+.av-acoes{display:flex;flex-wrap:wrap;gap:12px;margin:8px auto 0}
+.btn-sec{border-color:var(--ink);color:var(--ink)}
+.btn-sec:hover{border-color:var(--red);color:var(--red-txt)}
+@media(min-width:1100px){.av-lista{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible}}
+@media(max-width:600px){.av-topo{grid-template-columns:minmax(0,1fr)}.av-acoes .btn{width:100%}}
+
+/* Instagram */
+.ig-topo{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;color:#fff;background:radial-gradient(circle at 30% 110%,#fdc468 0%,#fa7e1e 25%,#d62976 55%,#962fbf 80%,#4f5bd5 100%)}
+.ig-topo svg{width:22px;height:22px}
+.insta{padding:0 max(5vw,16px) clamp(36px,5vw,64px)}
+.insta-in{max-width:1200px;margin:0 auto;border-radius:28px;padding:clamp(20px,3vw,32px) clamp(20px,4vw,44px);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:18px 24px;background:radial-gradient(circle at 0% 120%,#fdc468 0%,#fa7e1e 22%,#d62976 50%,#962fbf 78%,#4f5bd5 100%)}
+.insta-in>div{flex:1;min-width:220px}
+.insta-in h2{color:#fff;margin:0 0 4px}
+.insta-in p{margin:0;color:#fff;opacity:.92}
+.insta-ic{width:56px;height:56px;border-radius:16px;background:rgba(255,255,255,.2);display:grid;place-items:center}
+.insta-ic svg{width:32px;height:32px}
+.insta .btn-claro{color:#962fbf}
+@media(max-width:600px){.insta .btn{width:100%}}
+.topo nav a.ig-topo{color:#fff;padding:0}
