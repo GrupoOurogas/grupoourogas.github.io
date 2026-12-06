@@ -66,7 +66,7 @@ h3{font-size:20px}
 
 /* números */
 .numeros{background:var(--graf);color:#fff;padding:clamp(28px,4vw,48px) max(5vw,16px)}
-.numeros ul{list-style:none;margin:0 auto;padding:0;max-width:1200px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;text-align:center}
+.numeros ul{list-style:none;margin:0 auto;padding:0;max-width:1200px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;text-align:center}
 .numeros b{display:block;font-size:clamp(32px,4vw,48px);font-weight:900;color:var(--ouro);line-height:1.1}
 .numeros span{font-weight:700;font-size:15px;color:#e8e2dc}
 
@@ -157,6 +157,7 @@ details p{margin:0 0 14px;color:var(--suave)}
  .hx{padding-bottom:8px}
  .fotos{height:340px;max-width:460px;width:100%;justify-self:center}
  .numeros ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .numeros li:first-child{grid-column:1/-1}
  .produtos{grid-template-columns:minmax(0,1fr)}
  .dupla{grid-template-columns:minmax(0,1fr)}
  .rod-in{grid-template-columns:minmax(0,1fr)}
