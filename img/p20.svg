@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 420" role="img" aria-label="Cilindro de gás P20">
+<defs><linearGradient id="o" x1="0" x2="1"><stop offset="0" stop-color="#9c6a12"/><stop offset=".22" stop-color="#e7b444"/><stop offset=".42" stop-color="#fff0b8"/><stop offset=".62" stop-color="#e2a935"/><stop offset="1" stop-color="#8a5a0c"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#7d520c"/><stop offset=".45" stop-color="#d9a23a"/><stop offset="1" stop-color="#6f470a"/></linearGradient></defs>
+<rect x="46" y="30" width="68" height="46" rx="10" fill="none" stroke="url(#s)" stroke-width="11"/>
+<rect x="68" y="42" width="24" height="28" rx="4" fill="url(#o)"/>
+<path d="M36 112c0-26 20-40 44-40s44 14 44 40v266H36z" fill="url(#o)"/>
+<rect x="36" y="150" width="88" height="5" fill="#000" opacity=".12"/><rect x="36" y="330" width="88" height="5" fill="#000" opacity=".12"/>
+<path d="M36 372h88v12c0 8-6 14-14 14H50c-8 0-14-6-14-14z" fill="url(#s)"/>
+<path d="M42 396h76v18H42z" fill="url(#s)"/>
+<rect x="60" y="215" width="40" height="40" rx="20" fill="#000" opacity=".08"/>
+</svg>
